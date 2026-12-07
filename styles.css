@@ -1,0 +1,35 @@
+h1{color:rgb(97, 34, 28)}
+p{font-size:18px}
+h2{color:rgb(222, 215, 36)}
+body{
+    background-color:rgb(8, 95, 153);
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-image:linear-gradient(to right, rgb(72, 5, 72), rgb(11, 11, 90), white);
+    background-position: top center;
+}
+.page-header{background-color: bisque;}
+.footer-text{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:azure;
+}
+.star
+{
+    width: 60px;
+    height: 60px;
+    background-color: yellow;
+    border-radius: 50%;
+    animation: twinkle 2s
+}
+
+@keyframes twinkle{
+0% {background-color: yellow}
+50% {background-color: orange; width: 100px; height: 100px; border-radius: 100%;}
+100% {background-color: red}
+}
+
+
+/* @keyframes name{
+keyframe-selector
+from(bg color; width'border-radius)
+to (bg color)
+} */
